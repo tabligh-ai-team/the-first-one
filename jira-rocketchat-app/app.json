@@ -1,0 +1,15 @@
+{
+    "id": "com.internal.jira-task-creator",
+    "version": "1.0.0",
+    "requiredApiVersion": "^1.4.0",
+    "iconFile": "icon.png",
+    "author": {
+        "name": "Internal DevOps",
+        "homepage": "",
+        "support": ""
+    },
+    "name": "Jira Task Creator",
+    "nameSlug": "jira-task-creator",
+    "classFile": "JiraApp.ts",
+    "description": "Create Jira tasks directly from Rocket.Chat using /jira slash command"
+}

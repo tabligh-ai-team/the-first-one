@@ -1,0 +1,4 @@
+{
+    "jira_command_params": "quick|form|draft|me|help [summary]",
+    "jira_command_description": "Create Jira tasks directly from Rocket.Chat"
+}

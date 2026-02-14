@@ -1,0 +1,4 @@
+{
+    "jira_command_params": "quick|form|draft|me|help [خلاصه]",
+    "jira_command_description": "ساخت تسک جیرا مستقیماً از راکت چت"
+}
