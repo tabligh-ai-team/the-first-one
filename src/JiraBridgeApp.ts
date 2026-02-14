@@ -168,7 +168,6 @@ export class JiraBridgeApp extends App implements IUIKitInteractionHandler {
             label: block.newPlainTextObject('Summary'),
             element: block.newPlainTextInputElement({
                 actionId: INPUT_ACTION_ID,
-                minLength: 3,
             }),
         });
 
