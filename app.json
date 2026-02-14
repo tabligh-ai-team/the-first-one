@@ -1,0 +1,18 @@
+{
+    "id": "fbb0318e-0d7e-4b7e-b5f4-a4a59585dc8f",
+    "version": "0.1.0",
+    "requiredApiVersion": "^1.35.0",
+    "iconFile": "icon.svg",
+    "author": {
+        "name": "Internal Platform Team",
+        "homepage": "https://intra.local",
+        "support": "https://intra.local/support"
+    },
+    "name": "Jira Bridge Command",
+    "nameSlug": "jira-bridge-command",
+    "classFile": "src/JiraBridgeApp.ts",
+    "description": "Create Jira issues from Rocket.Chat using /jira subcommands.",
+    "implements": [
+        "IUIKitInteractionHandler"
+    ]
+}
