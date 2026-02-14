@@ -1,0 +1,19 @@
+{
+  "name": "rocketchat-jira-slashcommand",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Rocket.Chat App: Jira issue creation via slash commands + modal + drafts",
+  "license": "MIT",
+  "main": "dist/JiraBridgeApp.js",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "package": "rc-apps package"
+  },
+  "devDependencies": {
+    "@rocket.chat/apps-cli": "^1.13.0",
+    "@rocket.chat/apps-engine": "^1.59.1",
+    "@rocket.chat/ui-kit": "^0.39.0",
+    "@types/node": "^16.18.126",
+    "typescript": "^5.9.2"
+  }
+}

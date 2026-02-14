@@ -1,0 +1,18 @@
+{
+    "id": "c7f7c0dd-3a3a-4c1b-8a1a-9f9a0a2e2a2d",
+    "version": "0.1.0",
+    "requiredApiVersion": "^1.59.1",
+    "iconFile": "icon.png",
+    "name": "Jira Task Command",
+    "nameSlug": "jira-task-command",
+    "classFile": "src/JiraBridgeApp.ts",
+    "description": "Create Jira issues from Rocket.Chat with /jira (quick, modal, drafts, assign-to-me).",
+    "author": {
+        "name": "Internal Platform",
+        "homepage": "https://example.invalid",
+        "support": "https://example.invalid"
+    },
+    "implements": [
+        "IUIKitInteractionHandler"
+    ]
+}
